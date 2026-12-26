@@ -6,4 +6,5 @@ All notable changes to this repo are recorded here. The format follows [Keep a C
 
 ### Added
 
+- Next.js app with a placeholder home page, testnet network configuration, CI, security workflows, templates, design notes, AGENTS.md and HANDOFF.md.
 - Project docs: contributing guide, security policy, code of conduct, PRD, architecture and decisions.

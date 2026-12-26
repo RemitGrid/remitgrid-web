@@ -1,0 +1,12 @@
+{
+  "title": "RemitGrid",
+  "tagline": "Refundable escrow for SEP-31 remittance sends on Stellar.",
+  "how": "A sender locks USDC for one transfer. It goes to the receiving anchor when the anchor reports the payment complete, and back to the sender when the anchor rejects it or the transfer expires.",
+  "statusHeading": "Status",
+  "status": "Early-stage. Not audited. This site is a placeholder: transfer tracking and the demo are not built yet.",
+  "network": "Network: {network}",
+  "reposHeading": "Source code",
+  "contracts": "Escrow contract",
+  "relay": "Status relay",
+  "web": "This site and the SDK"
+}
