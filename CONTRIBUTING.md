@@ -4,7 +4,7 @@
 2. Read the issue's "Where the change goes" and "Acceptance criteria". Change only the files it lists.
 3. Branch from `main`: `feat/…`, `fix/…`, `docs/…` or `chore/…`, with the issue number.
 4. Commit with Conventional Commits: `type(scope): description`. One logical change per commit.
-5. Run the local checks (they arrive with the project setup in milestone M0):
+5. Run the local checks:
 
 ```bash
 npm ci
