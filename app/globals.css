@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Tokens from docs/DESIGN.md. Components use these names, never literal colours. */
+@theme {
+  --color-paper: #f7f8f6;
+  --color-ink: #16201d;
+  --color-muted: #52605b;
+  --color-held: #0b6b57;
+  --color-rule: #d5ddd9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #101614;
+    --color-ink: #e8eeeb;
+    --color-muted: #9fb0a9;
+    --color-held: #5fd0b3;
+    --color-rule: #2a3632;
+  }
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  color-scheme: light dark;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-held);
+  outline-offset: 2px;
+}
